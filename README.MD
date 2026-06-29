@@ -1,0 +1,3 @@
+# Repositório remoto para prática e estudo 
+
+Criei esse repo pra testar algumas coisas....
